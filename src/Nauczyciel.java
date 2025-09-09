@@ -10,6 +10,14 @@ public class Nauczyciel extends Osoba {
         this.przedmiot = przedmiot;
     }
 
+    public String getPrzedmiot() {
+        return przedmiot;
+    }
+
+    public void setPrzedmiot(String przedmiot) {
+        this.przedmiot = przedmiot;
+    }
+
     @Override
     public String toString() {
         return "Uczen{" +

@@ -8,6 +8,14 @@ public class Uczen extends Osoba {
         numerUcznia = liczbaObjektow;
     }
 
+    public int getNumerUcznia() {
+        return numerUcznia;
+    }
+
+    public void setNumerUcznia(int numerUcznia) {
+        this.numerUcznia = numerUcznia;
+    }
+
     @Override
     public String toString() {
         return "Uczen{" +
