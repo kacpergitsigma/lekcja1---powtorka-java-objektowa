@@ -18,10 +18,9 @@ public class Uczen extends Osoba {
 
     @Override
     public String toString() {
-        return "Uczen{" +
-                "imie='" + getImie() + '\'' +
-                ", nazwisko='" + getNazwisko() + '\'' +
-                ", numerUcznia=" + numerUcznia +
-                '}';
+        return  "\nimie=" + getImie() + '\n' +
+                "nazwisko=" + getNazwisko() + '\n' +
+                "numerUcznia=" + numerUcznia + "\n"
+                ;
     }
 }
