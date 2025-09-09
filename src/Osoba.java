@@ -6,6 +6,11 @@ public abstract class Osoba {
         this.nazwisko = nazwisko;
     }
 
+    public Osoba() {
+        this.imie = "Jan";
+        this.nazwisko = "Kowalski";
+    }
+
     public String getImie() {
         return imie;
     }
