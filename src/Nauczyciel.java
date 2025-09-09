@@ -9,4 +9,13 @@ public class Nauczyciel extends Osoba {
     public Nauczyciel(String przedmiot) {
         this.przedmiot = przedmiot;
     }
+
+    @Override
+    public String toString() {
+        return "Uczen{" +
+                "imie='" + getImie() + '\'' +
+                ", nazwisko='" + getNazwisko() + '\'' +
+                ", przedmiot=" + przedmiot +
+                '}';
+    }
 }
